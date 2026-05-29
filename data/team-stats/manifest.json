@@ -1,0 +1,287 @@
+{
+  "teams": {
+    "ancient-ones": {
+      "teamName": "Ancient Ones",
+      "scannedAt": "2026-05-28T21:13:36.256Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "ancient-ones-papyrus": {
+      "teamName": "Ancient Ones Papyrus",
+      "scannedAt": "2026-05-28T21:16:23.442Z",
+      "roster": 5,
+      "ok": 4,
+      "failed": 1
+    },
+    "ark-en-ciel": {
+      "teamName": "ARK EN CIEL",
+      "scannedAt": "2026-05-28T21:19:52.474Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "ark-moon": {
+      "teamName": "ARK Moon",
+      "scannedAt": "2026-05-28T21:23:21.537Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "ark-sharkis": {
+      "teamName": "ARK Sharkis",
+      "scannedAt": "2026-05-28T21:26:50.590Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "ark-sun": {
+      "teamName": "ARK Sun",
+      "scannedAt": "2026-05-28T21:30:19.869Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "arrakis-e-sport": {
+      "teamName": "Arrakis E-Sport",
+      "scannedAt": "2026-05-28T21:33:07.207Z",
+      "roster": 5,
+      "ok": 4,
+      "failed": 1
+    },
+    "blue-balls": {
+      "teamName": "Blue Balls",
+      "scannedAt": "2026-05-28T21:36:36.596Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "hade-esport": {
+      "teamName": "Hade Esport",
+      "scannedAt": "2026-05-28T21:40:05.717Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "mage-raidho": {
+      "teamName": "MAGE Raidho",
+      "scannedAt": "2026-05-28T21:42:52.902Z",
+      "roster": 5,
+      "ok": 4,
+      "failed": 1
+    },
+    "nexxus-esports": {
+      "teamName": "Nexxus Esports",
+      "scannedAt": "2026-05-28T21:46:22.109Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "olympus-e-sport": {
+      "teamName": "Olympus E-Sport",
+      "scannedAt": "2026-05-28T21:49:51.393Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "thg": {
+      "teamName": "THG",
+      "scannedAt": "2026-05-28T21:53:20.502Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "antic-esport": {
+      "teamName": "Antic Esport",
+      "scannedAt": "2026-05-28T21:56:49.784Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "aquilae": {
+      "teamName": "Aquilae",
+      "scannedAt": "2026-05-28T22:00:18.962Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "bloom": {
+      "teamName": "Bloom",
+      "scannedAt": "2026-05-28T22:03:48.168Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "boreal": {
+      "teamName": "BOREAL",
+      "scannedAt": "2026-05-28T22:07:15.564Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "cucked-in": {
+      "teamName": "CUCKED IN",
+      "scannedAt": "2026-05-28T22:10:44.677Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "emisphere": {
+      "teamName": "Emisphere",
+      "scannedAt": "2026-05-28T22:14:13.832Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "frost-tails": {
+      "teamName": "FROST TAILS",
+      "scannedAt": "2026-05-28T22:18:29.745Z",
+      "roster": 5,
+      "ok": 3,
+      "failed": 2
+    },
+    "genesis-nebula": {
+      "teamName": "Genesis Nebula",
+      "scannedAt": "2026-05-28T22:20:56.831Z",
+      "roster": 5,
+      "ok": 3,
+      "failed": 2
+    },
+    "kinder-ratio": {
+      "teamName": "Kinder Ratio",
+      "scannedAt": "2026-05-28T22:24:25.923Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "mind-blue": {
+      "teamName": "Mind Blue",
+      "scannedAt": "2026-05-28T22:26:31.299Z",
+      "roster": 5,
+      "ok": 3,
+      "failed": 2
+    },
+    "nomad-cso": {
+      "teamName": "NOMAD CSO",
+      "scannedAt": "2026-05-28T22:30:00.244Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "omerix": {
+      "teamName": "Omerix",
+      "scannedAt": "2026-05-29T10:51:49.520Z",
+      "roster": 5,
+      "ok": 3,
+      "failed": 2
+    },
+    "opc-esports": {
+      "teamName": "OPC Esports",
+      "scannedAt": "2026-05-29T10:55:18.625Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "pcs-lgn": {
+      "teamName": "PCS LGN",
+      "scannedAt": "2026-05-29T10:58:47.711Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "prestige": {
+      "teamName": "Prestige",
+      "scannedAt": "2026-05-29T11:02:16.630Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "ratatouille": {
+      "teamName": "Ratatouille",
+      "scannedAt": "2026-05-29T11:05:06.394Z",
+      "roster": 5,
+      "ok": 4,
+      "failed": 1
+    },
+    "scald": {
+      "teamName": "Scald",
+      "scannedAt": "2026-05-29T11:08:35.473Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "sentinel": {
+      "teamName": "SENTINEL",
+      "scannedAt": "2026-05-29T11:10:41.045Z",
+      "roster": 5,
+      "ok": 3,
+      "failed": 2
+    },
+    "solid-jaduars": {
+      "teamName": "Solid Jaduars",
+      "scannedAt": "2026-05-29T11:13:32.294Z",
+      "roster": 5,
+      "ok": 4,
+      "failed": 1
+    },
+    "t-bon-tu-wins": {
+      "teamName": "T bon tu wins",
+      "scannedAt": "2026-05-29T11:16:19.656Z",
+      "roster": 5,
+      "ok": 4,
+      "failed": 1
+    },
+    "galactix-esport": {
+      "teamName": "GALACTIX ESPORT",
+      "scannedAt": "2026-05-29T11:19:48.739Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "la-providence": {
+      "teamName": "La Providence",
+      "scannedAt": "2026-05-29T11:23:17.782Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "le-zoo-esport": {
+      "teamName": "Le ZOO Esport",
+      "scannedAt": "2026-05-29T11:26:46.601Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "odinis": {
+      "teamName": "Odinis",
+      "scannedAt": "2026-05-29T11:30:15.674Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "sncf-gaming-pro": {
+      "teamName": "SNCF Gaming Pro",
+      "scannedAt": "2026-05-29T11:33:44.635Z",
+      "roster": 5,
+      "ok": 5,
+      "failed": 0
+    },
+    "5-randoms": {
+      "teamName": "5 Randoms",
+      "scannedAt": "2026-05-29T11:36:31.819Z",
+      "roster": 5,
+      "ok": 4,
+      "failed": 1
+    }
+  },
+  "matchHistoryCount": 30,
+  "minGapMs": 1300,
+  "startedAt": "2026-05-28T21:10:08.398Z",
+  "updatedAt": "2026-05-29T11:36:31.820Z",
+  "finishedAt": "2026-05-29T11:36:31.820Z",
+  "totals": {
+    "teams": 39,
+    "playersOk": 178,
+    "playersFailed": 17
+  }
+}

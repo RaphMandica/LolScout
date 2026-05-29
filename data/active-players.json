@@ -1,0 +1,669 @@
+{
+  "tournament": "95 KOF#6 3031 Mai",
+  "teamCount": 39,
+  "playerCount": 193,
+  "riotIds": [
+    "17yo KR Rookie#KRRK",
+    "AO Crownless#DIABL",
+    "AQL Haste#TWERK",
+    "AQL Jiyesoo#JSO",
+    "AQL sQueaks#DOG",
+    "ARK Gass#223",
+    "ARK Guts#1717",
+    "ARK Kâdyn#189",
+    "ARK Meta#Meta",
+    "ARK clefig#GRAB",
+    "ARMIN ARLELT#GOAT",
+    "Aitlade#roxas",
+    "Amiral des mûres#EUW",
+    "Arrzak#ARZK",
+    "Asta#BARK",
+    "BRL Bozolecl0wn#KEKW",
+    "Benimaru shinmon#garo",
+    "CapsIsMyFather#CAPS",
+    "Corvo Attano#11111",
+    "Cutfastolighto#EUW",
+    "DarktOner#PRIME",
+    "EM Touba#mid",
+    "EM iKrez#EUW12",
+    "Elaster#EUW23",
+    "Elliot#plug",
+    "Enki72#EUW",
+    "FT Spiro#EUWW",
+    "Farming Monkey#AFK",
+    "FlashD#4379",
+    "FollowZz#22222",
+    "Furosse Le Prout#Biere",
+    "Fée Keur#222",
+    "GC8LD#GLS",
+    "Gabriel#JEZ",
+    "Gaunter de Meuré#Solal",
+    "HADE TDàmsT#WOLF",
+    "Hakai#28665",
+    "Hardddd#2115",
+    "Hichem#2602",
+    "Hugo#OTEUR",
+    "JONY DO#KISS",
+    "Just1Bastard#FRA",
+    "KC MOILTROU#PETOU",
+    "KC PAKEN#GOAT",
+    "Katashi#mid",
+    "Kidiwi#MID",
+    "Kyx#zzzzz",
+    "LAW HAMTARO#FF15",
+    "LAW marquis#law",
+    "LGN Eden#LIGHT",
+    "LR Όρροlí#JGL",
+    "Last run#000",
+    "Le Maitre Corbac#SWAIN",
+    "Loutchi#ARK",
+    "LéoKujo#PROF",
+    "LéoLeCargo#YI7",
+    "MCU Artone#SLY",
+    "MG Floufkipik#MGW",
+    "MGR PêcheurBZH#fish",
+    "MGR Sticky#OUAIS",
+    "MKA Aiville#ARK",
+    "MKA Ethra#tlv",
+    "MadLife Prime#SUP",
+    "Matiou#dead",
+    "Mel2#CACHE",
+    "Muammar Qadhafi#LIBYA",
+    "Neware#EUW01",
+    "Nireo#1408",
+    "Nono#エーフィ",
+    "OLP Mimolettus#SLY",
+    "OLP PepZedz#MCU",
+    "OLP Shyift#0000",
+    "OSV K0zZ#EUWW",
+    "OSV akuma ashi#ADC",
+    "Oompa Looompa#EUW",
+    "Orcybe#9961",
+    "P00tyne#1297",
+    "PCSA Carcha#Cocon",
+    "Pain dans cul#euw",
+    "Pikanstring#EUW",
+    "Pyra#EUWFR",
+    "QUENTIN#BOOST",
+    "Rush#SUPP",
+    "Rεsh#4796",
+    "STGG#GODS",
+    "Saxu#888",
+    "Seminol#pops",
+    "SenSen#EUWFR",
+    "Shin Hati#EU1",
+    "SonWaVe#back",
+    "Sonny Hayes#CARD",
+    "Stinna#FINAL",
+    "THORFINN#NORD",
+    "Tamuel#KIND",
+    "Tessa#ARK",
+    "Thibee#00000",
+    "Timesh#euw",
+    "Tokai Teio#Miel",
+    "Tomioka Giyu#Sardo",
+    "Très nul est con#Golem",
+    "Tumme#EUW",
+    "Whomp Whomp#CHOMP",
+    "Xeltop#grind",
+    "aVoN#show",
+    "ae chii#maï",
+    "amaretto#spitz",
+    "bambi sur l' a41#fusée",
+    "bartoh#euw",
+    "bg2ru#EUW",
+    "boji sama#aky",
+    "chaleureux#euw",
+    "charles leclerc#pneu",
+    "clawser#arche",
+    "dadou#cool",
+    "damarros#zobal",
+    "db4649t2006rs v3#euw",
+    "dertyup#4444",
+    "doragon#drg",
+    "drtk#027",
+    "démon roubaisien#cso",
+    "edgerunner#møøn",
+    "eomer#feur",
+    "erzonne#nagi",
+    "expedition 27#grief",
+    "eyesclosed#151",
+    "fbi ampibidou#adc",
+    "focus volkan#gxvkn",
+    "fright night#fell",
+    "frootz#viper",
+    "ft hamtaro#doge",
+    "ft kam#tails",
+    "graph#star",
+    "iall#kr20",
+    "inner focus#hihi",
+    "je veux loose#kdr",
+    "julgrim#3160",
+    "kaga#7L3",
+    "kisby reformed#chall",
+    "l homme au plan#exe",
+    "le gros bebe#raa",
+    "leah halton#mcu",
+    "lgn irinaih#nvts",
+    "lgn ludovyc#4csl",
+    "lgn massimo#euwcs",
+    "lilith periodacc#bandb",
+    "lockram#qlf",
+    "mastos chall#hld",
+    "mastou#agb",
+    "mcu neviir#vkx",
+    "mercury#laken",
+    "miterod#euw96",
+    "mitr4illette#euw",
+    "mycou#euw",
+    "oukhty katarina#euw",
+    "ox naïm#noob",
+    "pak1#eoz",
+    "paysan#serf",
+    "pcsa gwen#plant",
+    "poro#1811",
+    "prince doggy#woof",
+    "projet nainbappé#kcwin",
+    "qalbestyna#euw",
+    "qaxzqaxzaqaxcvcx#KR01",
+    "ra flamiror#euw",
+    "ra hyr0z#euw",
+    "scl filou#scald",
+    "scl kyosey#1214",
+    "seyzo#bête",
+    "showkz#sika",
+    "siiphi#9532",
+    "slix#euw3",
+    "sncf hikar#euw",
+    "snoopy on fiora#fiora",
+    "so life goes on#aimer",
+    "spartaa#euw",
+    "starboy#ky10",
+    "stn vactator#tag10",
+    "tazad#0606",
+    "tel#avivv",
+    "tigre sublime#euw",
+    "toji fushiguro#mad95",
+    "torakle#euw",
+    "tsugara#euw18",
+    "tsunami#sncf",
+    "undersea light#kai",
+    "vindicatif#arche",
+    "xiao lang bao#euw",
+    "xihnul#EUW",
+    "yoms#111",
+    "young thug#EUWWW",
+    "zelda two#2323",
+    "ÉmiIio#EUW",
+    "Βruce Vayne#Bɑt"
+  ],
+  "teams": [
+    {
+      "name": "Ancient Ones",
+      "slug": "ancient-ones",
+      "riotIds": [
+        "Farming Monkey#AFK",
+        "JONY DO#KISS",
+        "Muammar Qadhafi#LIBYA",
+        "Nireo#1408",
+        "Très nul est con#Golem"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Nireo%231408%2CFarming+Monkey%23AFK%2CTr%C3%A8s+nul+est+con%23Golem%2CJONY+DO%23KISS%2CMuammar+Qadhafi%23LIBYA"
+    },
+    {
+      "name": "Ancient Ones Papyrus",
+      "slug": "ancient-ones-papyrus",
+      "riotIds": [
+        "AO Crownless#DIABL",
+        "Hakai#28665",
+        "KC PAKEN#GOAT",
+        "P00tyne#1297",
+        "Βruce Vayne#Bɑt"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=P00tyne%231297%2CHakai%2328665%2CAO+Crownless%23DIABL%2C%CE%92ruce+Vayne%23B%C9%91t%2CKC+PAKEN%23GOAT"
+    },
+    {
+      "name": "ARK EN CIEL",
+      "slug": "ark-en-ciel",
+      "riotIds": [
+        "Amiral des mûres#EUW",
+        "Elaster#EUW23",
+        "LAW HAMTARO#FF15",
+        "LAW marquis#law",
+        "ÉmiIio#EUW"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Amiral+des+m%C3%BBres%23EUW%2C%C3%89miIio%23EUW%2CLAW+HAMTARO%23FF15%2CElaster%23EUW23%2CLAW+marquis%23law"
+    },
+    {
+      "name": "ARK Moon",
+      "slug": "ark-moon",
+      "riotIds": [
+        "MCU Artone#SLY",
+        "MG Floufkipik#MGW",
+        "Stinna#FINAL",
+        "Tessa#ARK",
+        "Tumme#EUW"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=MG+Floufkipik%23MGW%2CMCU+Artone%23SLY%2CTumme%23EUW%2CTessa%23ARK%2CStinna%23FINAL"
+    },
+    {
+      "name": "ARK Sharkis",
+      "slug": "ark-sharkis",
+      "riotIds": [
+        "Enki72#EUW",
+        "Kidiwi#MID",
+        "Loutchi#ARK",
+        "MKA Aiville#ARK",
+        "MKA Ethra#tlv"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=MKA+Aiville%23ARK%2CMKA+Ethra%23tlv%2CLoutchi%23ARK%2CEnki72%23EUW%2CKidiwi%23MID"
+    },
+    {
+      "name": "ARK Sun",
+      "slug": "ark-sun",
+      "riotIds": [
+        "FlashD#4379",
+        "FollowZz#22222",
+        "Le Maitre Corbac#SWAIN",
+        "Neware#EUW01",
+        "THORFINN#NORD"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=FlashD%234379%2CFollowZz%2322222%2CTHORFINN%23NORD%2CNeware%23EUW01%2CLe+Maitre+Corbac%23SWAIN"
+    },
+    {
+      "name": "Arrakis E-Sport",
+      "slug": "arrakis-e-sport",
+      "riotIds": [
+        "ARK Gass#223",
+        "ARK Guts#1717",
+        "ARK Kâdyn#189",
+        "ARK Meta#Meta",
+        "ARK clefig#GRAB"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=ARK+Meta%23Meta%2CARK+Kâdyn%23189%2CARK+Gass%23223%2CARK+clefig%23GRAB%2CARK+Guts%231717"
+    },
+    {
+      "name": "Blue Balls",
+      "slug": "blue-balls",
+      "riotIds": [
+        "Furosse Le Prout#Biere",
+        "LéoLeCargo#YI7",
+        "Oompa Looompa#EUW",
+        "Pyra#EUWFR",
+        "Tokai Teio#Miel"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Furosse+Le+Prout%23Biere%2CTokai+Teio%23Miel%2CPyra%23EUWFR%2CL%C3%A9oLeCargo%23YI7%2COompa+Looompa%23EUW"
+    },
+    {
+      "name": "Hade Esport",
+      "slug": "hade-esport",
+      "riotIds": [
+        "Arrzak#ARZK",
+        "DarktOner#PRIME",
+        "HADE TDàmsT#WOLF",
+        "Mel2#CACHE",
+        "OSV K0zZ#EUWW"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=DarktOner%23PRIME%2CHADE+TD%C3%A0msT%23WOLF%2CArrzak%23ARZK%2COSV+K0zZ%23EUWW%2CMel2%23CACHE"
+    },
+    {
+      "name": "MAGE Raidho",
+      "slug": "mage-raidho",
+      "riotIds": [
+        "LR Όρροlí#JGL",
+        "MGR PêcheurBZH#fish",
+        "MGR Sticky#OUAIS",
+        "Pain dans cul#euw"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=LR+%CE%8C%CF%81%CF%81%CE%BFl%C3%AD%23JGL%2CGar%C3%A7on+stellaire%2CPain+dans+cul%23euw%2CMGR+P%C3%AAcheurBZH%23fish%2CMGR+Sticky%23OUAIS"
+    },
+    {
+      "name": "Nexxus Esports",
+      "slug": "nexxus-esports",
+      "riotIds": [
+        "Asta#BARK",
+        "Hardddd#2115",
+        "Last run#000",
+        "MadLife Prime#SUP",
+        "inner focus#hihi"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=inner+focus%23hihi%2CAsta%23BARK%2CLast+run%23000%2CHardddd%232115%2CMadLife+Prime%23SUP"
+    },
+    {
+      "name": "Olympus E-Sport",
+      "slug": "olympus-e-sport",
+      "riotIds": [
+        "OLP Mimolettus#SLY",
+        "OLP PepZedz#MCU",
+        "OLP Shyift#0000",
+        "bg2ru#EUW",
+        "leah halton#mcu"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=OLP+Shyift%230000%2COLP+Mimolettus%23SLY%2Cleah+halton%23mcu%2COLP+PepZedz%23MCU%2Cbg2ru%23EUW"
+    },
+    {
+      "name": "THG",
+      "slug": "thg",
+      "riotIds": [
+        "Just1Bastard#FRA",
+        "Kyx#zzzzz",
+        "Orcybe#9961",
+        "Rush#SUPP",
+        "Shin Hati#EU1"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Shin+Hati%23EU1%2CJust1Bastard%23FRA%2COrcybe%239961%2CKyx%23zzzzz%2CRush%23SUPP"
+    },
+    {
+      "name": "Antic Esport",
+      "slug": "antic-esport",
+      "riotIds": [
+        "EM iKrez#EUW12",
+        "KC MOILTROU#PETOU",
+        "LéoKujo#PROF",
+        "Saxu#888",
+        "SenSen#EUWFR"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=KC+MOILTROU%23PETOU%2CSenSen%23EUWFR%2CL%C3%A9oKujo%23PROF%2CSaxu%23888%2CEM+iKrez%23EUW12"
+    },
+    {
+      "name": "Aquilae",
+      "slug": "aquilae",
+      "riotIds": [
+        "AQL Haste#TWERK",
+        "AQL Jiyesoo#JSO",
+        "AQL sQueaks#DOG",
+        "Pikanstring#EUW",
+        "Tamuel#KIND"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=AQL+Haste%23TWERK%2CTamuel%23KIND%2CAQL+sQueaks%23DOG%2CPikanstring%23EUW%2CAQL+Jiyesoo%23JSO"
+    },
+    {
+      "name": "Bloom",
+      "slug": "bloom",
+      "riotIds": [
+        "Cutfastolighto#EUW",
+        "FT Spiro#EUWW",
+        "STGG#GODS",
+        "Thibee#00000",
+        "aVoN#show"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Cutfastolighto%23EUW%2CFT+Spiro%23EUWW%2CaVoN%23show%2CThibee%2300000%2CSTGG%23GODS"
+    },
+    {
+      "name": "BOREAL",
+      "slug": "boreal",
+      "riotIds": [
+        "Aitlade#roxas",
+        "Arrzak#ARZK",
+        "BRL Bozolecl0wn#KEKW",
+        "Matiou#dead",
+        "QUENTIN#BOOST"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Arrzak%23ARZK%2CMatiou%23dead%2CBRL+Bozolecl0wn%23KEKW%2CAitlade%23roxas%2CQUENTIN%23BOOST"
+    },
+    {
+      "name": "CUCKED IN",
+      "slug": "cucked-in",
+      "riotIds": [
+        "ARMIN ARLELT#GOAT",
+        "Gabriel#JEZ",
+        "Hichem#2602",
+        "Hugo#OTEUR",
+        "Sonny Hayes#CARD"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Hichem%232602%2CARMIN+ARLELT%23GOAT%2CGabriel%23JEZ%2CSonny+Hayes%23CARD%2CHugo%23OTEUR"
+    },
+    {
+      "name": "Emisphere",
+      "slug": "emisphere",
+      "riotIds": [
+        "Benimaru shinmon#garo",
+        "EM Touba#mid",
+        "GC8LD#GLS",
+        "OSV akuma ashi#ADC",
+        "clawser#arche"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=OSV+akuma+ashi%23ADC%2Cclawser%23arche%2CBenimaru+shinmon%23garo%2CEM+Touba%23mid%2CGC8LD%23GLS"
+    },
+    {
+      "name": "FROST TAILS",
+      "slug": "frost-tails",
+      "riotIds": [
+        "eyesclosed#151",
+        "fbi ampibidou#adc",
+        "ft hamtaro#doge",
+        "julgrim#3160",
+        "slix#euw3"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=eyesclosed%23151%2Cft+hamtaro%23doge%2Cslix%23euw3%2Cfbi+ampibidou%23adc%2Cjulgrim%233160"
+    },
+    {
+      "name": "Genesis Nebula",
+      "slug": "genesis-nebula",
+      "riotIds": [
+        "SonWaVe#back",
+        "ft kam#tails",
+        "kisby reformed#chall",
+        "lilith periodacc#bandb",
+        "mcu neviir#vkx"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=SonWaVe%23back%2Cmcu+neviir%23vkx%2Clilith+periodacc%23bandb%2Ckisby+reformed%23chall%2Cft+kam%23tails"
+    },
+    {
+      "name": "Kinder Ratio",
+      "slug": "kinder-ratio",
+      "riotIds": [
+        "amaretto#spitz",
+        "bartoh#euw",
+        "je veux loose#kdr",
+        "showkz#sika",
+        "toji fushiguro#mad95"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=je+veux+loose%23kdr%2Cshowkz%23sika%2Ctoji+fushiguro%23mad95%2Camaretto%23spitz%2Cbartoh%23euw"
+    },
+    {
+      "name": "Mind Blue",
+      "slug": "mind-blue",
+      "riotIds": [
+        "Tomioka Giyu#Sardo",
+        "chaleureux#euw",
+        "mercury#laken",
+        "seyzo#bête",
+        "tsugara#euw18"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Tomioka+Giyu%23Sardo%2Cmercury%23laken%2Ctsugara%23euw18%2Cseyzo%23b%C3%AAte%2Cchaleureux%23euw"
+    },
+    {
+      "name": "NOMAD CSO",
+      "slug": "nomad-cso",
+      "riotIds": [
+        "db4649t2006rs v3#euw",
+        "démon roubaisien#cso",
+        "paysan#serf",
+        "torakle#euw",
+        "undersea light#kai"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=d%C3%A9mon+roubaisien%23cso%2Cpaysan%23serf%2Cundersea+light%23kai%2Ctorakle%23euw%2Cdb4649t2006rs+v3%23euw"
+    },
+    {
+      "name": "Omerix",
+      "slug": "omerix",
+      "riotIds": [
+        "Katashi#mid",
+        "Seminol#pops",
+        "damarros#zobal",
+        "ox naïm#noob",
+        "stn vactator#tag10"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Katashi%23mid%2CSeminol%23pops%2Cdamarros%23zobal%2Cox+na%C3%AFm%23noob%2Cstn+vactator%23tag10"
+    },
+    {
+      "name": "OPC Esports",
+      "slug": "opc-esports",
+      "riotIds": [
+        "drtk#027",
+        "edgerunner#møøn",
+        "graph#star",
+        "l homme au plan#exe",
+        "projet nainbappé#kcwin"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=edgerunner%23m%C3%B8%C3%B8n%2Cl+homme+au+plan%23exe%2Cprojet+nainbapp%C3%A9%23kcwin%2Cdrtk%23027%2Cgraph%23star"
+    },
+    {
+      "name": "PCS LGN",
+      "slug": "pcs-lgn",
+      "riotIds": [
+        "LGN Eden#LIGHT",
+        "Timesh#euw",
+        "lgn irinaih#nvts",
+        "lgn ludovyc#4csl",
+        "lgn massimo#euwcs"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=LGN+Eden%23LIGHT%2CTimesh%23euw%2Clgn+massimo%23euwcs%2Clgn+irinaih%23nvts%2Clgn+ludovyc%234csl"
+    },
+    {
+      "name": "Prestige",
+      "slug": "prestige",
+      "riotIds": [
+        "oukhty katarina#euw",
+        "pak1#eoz",
+        "starboy#ky10",
+        "vindicatif#arche",
+        "young thug#EUWWW"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=young+thug%23EUWWW%2Cvindicatif%23arche%2Cpak1%23eoz%2Cstarboy%23ky10%2Coukhty+katarina%23euw"
+    },
+    {
+      "name": "Ratatouille",
+      "slug": "ratatouille",
+      "riotIds": [
+        "ae chii#maï",
+        "bambi sur l' a41#fusée",
+        "doragon#drg",
+        "poro#1811",
+        "xihnul#EUW"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=bambi+sur+l%27+a41%23fus%C3%A9e%2Cae+chii%23ma%C3%AF%2Cxihnul%23EUW%2Cdoragon%23drg%2Cporo%231811"
+    },
+    {
+      "name": "Scald",
+      "slug": "scald",
+      "riotIds": [
+        "scl filou#scald",
+        "siiphi#9532",
+        "snoopy on fiora#fiora",
+        "so life goes on#aimer",
+        "yoms#111"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=so+life+goes+on%23aimer%2Csnoopy+on+fiora%23fiora%2Csiiphi%239532%2Cscl+filou%23scald%2Cyoms%23111"
+    },
+    {
+      "name": "SENTINEL",
+      "slug": "sentinel",
+      "riotIds": [
+        "charles leclerc#pneu",
+        "dadou#cool",
+        "mastos chall#hld",
+        "tigre sublime#euw",
+        "zelda two#2323"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=mastos+chall%23hld%2Cdadou%23cool%2Ccharles+leclerc%23pneu%2Czelda+two%232323%2Ctigre+sublime%23euw"
+    },
+    {
+      "name": "Solid Jaduars",
+      "slug": "solid-jaduars",
+      "riotIds": [
+        "Fée Keur#222",
+        "Gaunter de Meuré#Solal",
+        "expedition 27#grief",
+        "frootz#viper",
+        "tel#avivv"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=F%C3%A9e+Keur%23222%2CGaunter+de+Meur%C3%A9%23Solal%2Cfrootz%23viper%2Cexpedition+27%23grief%2Ctel%23avivv"
+    },
+    {
+      "name": "T bon tu wins",
+      "slug": "t-bon-tu-wins",
+      "riotIds": [
+        "17yo KR Rookie#KRRK",
+        "Corvo Attano#11111",
+        "Xeltop#grind",
+        "kaga#7L3",
+        "qaxzqaxzaqaxcvcx#KR01"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=17yo+KR+Rookie%23KRRK%2Cqaxzqaxzaqaxcvcx%23KR01%2CXeltop%23grind%2CCorvo+Attano%2311111%2Ckaga%237L3"
+    },
+    {
+      "name": "GALACTIX ESPORT",
+      "slug": "galactix-esport",
+      "riotIds": [
+        "Nono#エーフィ",
+        "dertyup#4444",
+        "focus volkan#gxvkn",
+        "qalbestyna#euw",
+        "tazad#0606"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Nono%23%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3%2Ctazad%230606%2Cqalbestyna%23euw%2Cdertyup%234444%2Cfocus+volkan%23gxvkn"
+    },
+    {
+      "name": "La Providence",
+      "slug": "la-providence",
+      "riotIds": [
+        "le gros bebe#raa",
+        "lockram#qlf",
+        "mitr4illette#euw",
+        "ra flamiror#euw",
+        "ra hyr0z#euw"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=le+gros+bebe%23raa%2Cmitr4illette%23euw%2Clockram%23qlf%2Cra+flamiror%23euw%2Cra+hyr0z%23euw"
+    },
+    {
+      "name": "Le ZOO Esport",
+      "slug": "le-zoo-esport",
+      "riotIds": [
+        "Elliot#plug",
+        "erzonne#nagi",
+        "fright night#fell",
+        "iall#kr20",
+        "scl kyosey#1214"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=Elliot%23plug%2Ciall%23kr20%2Cerzonne%23nagi%2Cfright+night%23fell%2Cscl+kyosey%231214"
+    },
+    {
+      "name": "Odinis",
+      "slug": "odinis",
+      "riotIds": [
+        "eomer#feur",
+        "mastou#agb",
+        "pcsa gwen#plant",
+        "prince doggy#woof",
+        "xiao lang bao#euw"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=mastou%23agb%2Cprince+doggy%23woof%2Ceomer%23feur%2Cpcsa+gwen%23plant%2Cxiao+lang+bao%23euw"
+    },
+    {
+      "name": "SNCF Gaming Pro",
+      "slug": "sncf-gaming-pro",
+      "riotIds": [
+        "miterod#euw96",
+        "mycou#euw",
+        "sncf hikar#euw",
+        "spartaa#euw",
+        "tsunami#sncf"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=sncf+hikar%23euw%2Cmiterod%23euw96%2Cmycou%23euw%2Ctsunami%23sncf%2Cspartaa%23euw"
+    },
+    {
+      "name": "5 Randoms",
+      "slug": "5-randoms",
+      "riotIds": [
+        "CapsIsMyFather#CAPS",
+        "PCSA Carcha#Cocon",
+        "Rεsh#4796",
+        "Whomp Whomp#CHOMP",
+        "boji sama#aky"
+      ],
+      "opggLink": "https://op.gg/fr/lol/multisearch/euw?summoners=boji+sama%23aky%2CPCSA+Carcha%23Cocon%2CCapsIsMyFather%23CAPS%2CWhomp+Whomp%23CHOMP%2CR%CE%B5sh%234796"
+    }
+  ]
+}

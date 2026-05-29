@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0c14;
+  --surface: #111420;
+  --surface2: #161927;
+  --border: #1e2438;
+  --gold: #c89b3c;
+  --gold2: #f0d060;
+  --blue: #0bc4d4;
+  --red: #e84057;
+  --green: #4caf7d;
+  --text: #cdd6f4;
+  --muted: #6c7a9c;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface2);
+  --color-border: var(--border);
+  --color-gold: var(--gold);
+  --color-gold2: var(--gold2);
+  --color-blue: var(--blue);
+  --color-red: var(--red);
+  --color-green: var(--green);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --font-display: "Rajdhani", sans-serif;
+  --font-body: "Exo 2", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.badge-red {
+  background: rgba(232, 64, 87, 0.2);
+  color: var(--red);
+  border: 1px solid rgba(232, 64, 87, 0.4);
+}
+
+.badge-gold {
+  background: rgba(200, 155, 60, 0.2);
+  color: var(--gold2);
+  border: 1px solid rgba(200, 155, 60, 0.4);
+}
+
+.badge-blue {
+  background: rgba(11, 196, 212, 0.15);
+  color: var(--blue);
+  border: 1px solid rgba(11, 196, 212, 0.35);
+}
+
+.role-top {
+  border-color: #d17f20;
+}
+.role-jgl {
+  border-color: #2ecc71;
+}
+.role-mid {
+  border-color: #5688e5;
+}
+.role-adc {
+  border-color: #e84057;
+}
+.role-sup {
+  border-color: #a855f7;
+}
+
+/* Matchup page polish */
+.matchup-glow-gold {
+  box-shadow: 0 0 40px rgba(200, 155, 60, 0.08);
+}
+.matchup-glow-red {
+  box-shadow: 0 0 40px rgba(232, 64, 87, 0.08);
+}

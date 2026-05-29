@@ -1,0 +1,8 @@
+{
+  "teams": {
+    "team:example-slug": "Notes sur cette équipe adverse..."
+  },
+  "players": {
+    "player:gameName#tag": "One-trick Yasuo observé en tournoi"
+  }
+}
